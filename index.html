@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexCorp | Enterprise Solutions & Digital Transformation</title>
+    <!-- Premium Google Fonts: Inter for clean UI, Outfit for expressive headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- External CSS file for styling -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Accessible skip link to jump past global navigation -->
+    <a href="#main-content-start" class="skip-link">Skip to main content</a>
+
+    <!-- 
+      SEMANTIC TAG: <header>
+      Definition: Represents container elements that hold headers, branding, logos, or primary entry metadata.
+    -->
+    <header class="site-header">
+        <section class="header-container">
+            <figure class="brand-logo-container">
+                <span class="brand-icon" aria-hidden="true">A</span>
+                <figcaption class="brand-title">ApexCorp Solutions</figcaption>
+            </figure>
+            <aside class="header-meta" aria-label="System Status">
+                <span class="header-meta-dot"></span>
+                <span>All operations operational</span>
+            </aside>
+        </section>
+    </header>
+
+    <!-- 
+      SEMANTIC TAG: <nav>
+      Definition: Explicit container representing navigational panels or menu structures linking within or outside the portal.
+    -->
+    <nav class="main-navigation" aria-label="Primary Website Navigation">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="#" class="nav-link active" aria-current="page">Home</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Portfolio</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- 
+      SEMANTIC TAG: <section class="layout-container">
+      Definition: A thematic grouping of content. Styled as a Grid layout to divide the aside columns and main area.
+      No generic <div> is used here.
+    -->
+    <section class="layout-container">
+
+        <!-- 
+          SEMANTIC TAG: <aside> (LEFT SIDEBAR)
+          Definition: Portions of the page holding content tangentially related, ideal for lists, local actions, or widgets.
+        -->
+        <aside class="sidebar-left" aria-label="Quick Links & Resources">
+            <section class="sidebar-card">
+                <h2 class="sidebar-card-title">Quick Links</h2>
+                <nav aria-label="Sidebar navigation links">
+                    <ul class="quick-links-list">
+                        <li class="quick-link-item">
+                            <a href="#">
+                                <span class="quick-link-bullet">■</span>
+                                Client Portal
+                            </a>
+                        </li>
+                        <li class="quick-link-item">
+                            <a href="#">
+                                <span class="quick-link-bullet">■</span>
+                                Knowledge Base
+                            </a>
+                        </li>
+                        <li class="quick-link-item">
+                            <a href="#">
+                                <span class="quick-link-bullet">■</span>
+                                System Status
+                            </a>
+                        </li>
+                        <li class="quick-link-item">
+                            <a href="#">
+                                <span class="quick-link-bullet">■</span>
+                                Partner Network
+                            </a>
+                        </li>
+                        <li class="quick-link-item">
+                            <a href="#">
+                                <span class="quick-link-bullet">■</span>
+                                Careers Info
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section class="sidebar-card support-widget">
+                <h2 class="sidebar-card-title">Need Assistance?</h2>
+                <p>Access our priority enterprise helpdesk available around the clock.</p>
+                <a href="#" class="support-button">Submit Support Ticket</a>
+            </section>
+        </aside>
+
+        <!-- 
+          SEMANTIC TAG: <main>
+          Definition: Identifies the root dominant content node for the page layout. Contains distinct child sections.
+        -->
+        <main class="main-content" id="main-content-start">
+
+            <!-- HERO SECTION: Standard Section Grouping -->
+            <section class="hero-section" aria-labelledby="hero-heading">
+                <span class="hero-badge">Enterprise Capabilities</span>
+                <h1 id="hero-heading" class="hero-title">Pioneering Digital Transformation</h1>
+                <p class="hero-desc">We deliver premium end-to-end strategy, AI automation, and robust cybersecurity
+                    architectures engineered for modern market leaders.</p>
+                <section class="hero-actions">
+                    <a href="#" class="btn-primary">Explore Services</a>
+                    <a href="#" class="btn-secondary">Request Consultation</a>
+                </section>
+            </section>
+
+            <!-- PROJECT OVERVIEW SECTION: Highlights latest case study -->
+            <section aria-labelledby="projects-heading">
+                <header class="section-header">
+                    <h2 id="projects-heading" class="section-title">Featured Engagement</h2>
+                </header>
+
+                <!-- 
+                  SEMANTIC TAG: <article>
+                  Definition: Completely standalone element intended to be reusable, representing articles, case studies or entries.
+                -->
+                <article class="project-card">
+                    <figure class="project-media">
+                        <section class="project-image-placeholder">
+                            <h3>ApexCloud Integration</h3>
+                            <p>Global Architecture Redeployment</p>
+                        </section>
+                        <figcaption class="project-category">Case Study</figcaption>
+                    </figure>
+                    <section class="project-content">
+                        <header>
+                            <h3 class="project-title">Migration to Enterprise Multi-Cloud System</h3>
+                            <p class="project-text">Successfully transitioned a multinational bank's legacy framework
+                                into a zero-trust multi-cloud ecosystem, yielding a 40% efficiency gain.</p>
+                        </header>
+                        <footer class="project-footer">
+                            <ul class="project-tags">
+                                <li class="tag">Multi-Cloud</li>
+                                <li class="tag">Zero-Trust Security</li>
+                                <li class="tag">Enterprise Devops</li>
+                            </ul>
+                            <a href="#" class="project-link">
+                                Read Case Study <span>&rarr;</span>
+                            </a>
+                        </footer>
+                    </section>
+                </article>
+            </section>
+
+            <!-- FEATURES & CAPABILITIES SECTION -->
+            <section aria-labelledby="features-heading">
+                <header class="section-header">
+                    <h2 id="features-heading" class="section-title">Our Capabilities</h2>
+                </header>
+
+                <section class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <article class="feature-card">
+                        <header>
+                            <span class="feature-icon-wrapper">🛡️</span>
+                            <h3 class="feature-title">Cybersecurity Defense</h3>
+                        </header>
+                        <p class="feature-desc">Active threat hunt operations, modern identity access validation, and
+                            advanced end-to-end security architectures.</p>
+                    </article>
+
+                    <!-- Feature Card 2 -->
+                    <article class="feature-card">
+                        <header>
+                            <span class="feature-icon-wrapper">🤖</span>
+                            <h3 class="feature-title">AI Automation</h3>
+                        </header>
+                        <p class="feature-desc">Infusing custom LLMs and advanced cognitive workflows into corporate
+                            processes to unlock massive operational velocity.</p>
+                    </article>
+
+                    <!-- Feature Card 3 -->
+                    <article class="feature-card">
+                        <header>
+                            <span class="feature-icon-wrapper">☁️</span>
+                            <h3 class="feature-title">Cloud Infrastructure</h3>
+                        </header>
+                        <p class="feature-desc">Modern containerization strategy, seamless migration planning, and
+                            continuous optimization metrics.</p>
+                    </article>
+
+                    <!-- Feature Card 4 -->
+                    <article class="feature-card">
+                        <header>
+                            <span class="feature-icon-wrapper">📈</span>
+                            <h3 class="feature-title">Strategic Consulting</h3>
+                        </header>
+                        <p class="feature-desc">Forward-leaning IT blueprints and digital maturity scaling assessments
+                            targeted to accelerate enterprise valuation.</p>
+                    </article>
+                </section>
+            </section>
+
+        </main>
+
+        <!-- 
+          SEMANTIC TAG: <aside> (RIGHT SIDEBAR)
+          Definition: Secondary sidebar for system-wide alerts, real-time news updates, and subscription hooks.
+        -->
+        <aside class="sidebar-right" aria-label="Notifications and Updates">
+
+            <section class="sidebar-card">
+                <h2 class="sidebar-card-title">Recent Updates</h2>
+                <ul class="notification-list">
+                    <li class="notification-item urgent">
+                        <article>
+                            <time class="notification-time" datetime="2026-06-04">June 04, 2026</time>
+                            <h3 class="notification-title">Platform Upgrade Scheduled</h3>
+                            <p class="notification-desc">Core customer portal interface will undergo routine maintenance
+                                at 02:00 UTC.</p>
+                        </article>
+                    </li>
+                    <li class="notification-item new">
+                        <article>
+                            <time class="notification-time" datetime="2026-06-02">June 02, 2026</time>
+                            <h3 class="notification-title">New Security Audit Log</h3>
+                            <p class="notification-desc">Quarterly corporate cybersecurity audit logs have been compiled
+                                and sent to system stakeholders.</p>
+                        </article>
+                    </li>
+                    <li class="notification-item">
+                        <article>
+                            <time class="notification-time" datetime="2026-05-28">May 28, 2026</time>
+                            <h3 class="notification-title">ESG Report Published</h3>
+                            <p class="notification-desc">Review our 2026 environmental, social, and corporate governance
+                                compliance targets.</p>
+                        </article>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="sidebar-card">
+                <h2 class="sidebar-card-title">Newsletter</h2>
+                <section class="newsletter-section">
+                    <p class="newsletter-desc">Subscribe to obtain premium quarterly technical analyses and industry
+                        trends.</p>
+                    <!-- Form containing inputs, labels, and action button. Zero divs are used. -->
+                    <form class="newsletter-form" action="#" method="POST" aria-label="Newsletter Subscription Form">
+                        <label for="newsletter-email" class="skip-link">Email Address</label>
+                        <input type="email" id="newsletter-email" class="form-input" placeholder="name@company.com"
+                            required aria-required="true">
+                        <button type="submit" class="form-submit-btn">Subscribe Now</button>
+                    </form>
+                </section>
+            </section>
+
+        </aside>
+
+    </section>
+
+    <!-- 
+      SEMANTIC TAG: <footer>
+      Definition: Standard concluding section of the page layout containing copyrights, directories, and corporate policies.
+    -->
+    <footer class="site-footer">
+        <section class="footer-grid">
+            <section class="footer-column">
+                <h2 class="footer-title">ApexCorp Solutions</h2>
+                <p class="footer-desc">Enabling market leaders to command their digital landscapes with zero friction
+                    and enterprise-grade resiliency.</p>
+            </section>
+            <section class="footer-column">
+                <h2 class="footer-title">Explore Resources</h2>
+                <ul class="footer-links-list">
+                    <li class="footer-link"><a href="#">Strategic Consulting</a></li>
+                    <li class="footer-link"><a href="#">Security Engineering</a></li>
+                    <li class="footer-link"><a href="#">Client Success Case Studies</a></li>
+                    <li class="footer-link"><a href="#">Developer Documentation</a></li>
+                </ul>
+            </section>
+            <section class="footer-column">
+                <h2 class="footer-title">Follow Us</h2>
+                <ul class="social-links">
+                    <li>
+                        <a href="#" class="social-icon-link" aria-label="LinkedIn Profile">
+                            <span aria-hidden="true">in</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="social-icon-link" aria-label="Twitter Feed">
+                            <span aria-hidden="true">𝕏</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="social-icon-link" aria-label="GitHub Repository">
+                            <span aria-hidden="true">git</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </section>
+
+        <section class="footer-bottom">
+            <p>&copy; 2026 ApexCorp Solutions. All rights reserved. Made under strict W3C standards.</p>
+            <ul class="footer-bottom-links">
+                <li class="footer-bottom-link"><a href="#">Privacy Policy</a></li>
+                <li class="footer-bottom-link"><a href="#">Terms of Service</a></li>
+                <li class="footer-bottom-link"><a href="#">Accessibility Statement</a></li>
+            </ul>
+        </section>
+    </footer>
+</body>
+</html>
